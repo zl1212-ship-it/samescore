@@ -7,7 +7,7 @@ authors:
   - given-names: Yuxia
     family-names: Liang
     orcid: "https://orcid.org/0009-0008-6489-3836"
-version: 0.1.0
+version: 0.1.1
 license: MIT
 repository-code: "https://github.com/zl1212-ship-it/samescore"
 date-released: "2026-12-11"

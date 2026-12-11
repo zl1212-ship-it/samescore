@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "samescore"
-version = "0.1.0"
+version = "0.1.1"
 description = "Checks for AI judges against human ratings: agreement, score gaps between groups at equal human scores, swap tests, and decisions at a cutoff."
 readme = "README.md"
 requires-python = ">=3.11"

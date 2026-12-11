@@ -8,7 +8,7 @@ score to work of the same quality?
 
 ## What it does
 
-Version 0.1.0 is the first release. It has four checks:
+samescore has four checks:
 
 - `agreement`: how closely a judge's scores match human scores, and how that
   compares with the agreement between two human raters.
@@ -378,6 +378,12 @@ samescore covers a narrower ground: comparing two groups at equal human scores
 and at a cutoff while allowing for rating error in the human scores, and a
 general swap test. The descriptions above follow each project's own
 documentation as of December 2026.
+
+## Citing
+
+If you use samescore, GitHub's "Cite this repository" button gives a
+reference built from `CITATION.cff`. Each release from 0.1.1 on is also
+archived on Zenodo.
 
 ## License
 
