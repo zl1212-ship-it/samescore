@@ -1,0 +1,19 @@
+quantity,estimate,ci_low,ci_high,p_value,n,swap,judge
+"mean score, shown second",0.06725468577728776,0.020370828947717037,0.11105862006552095,,1814,which answer is shown first,claude-haiku-5-5
+"mean score, shown first",0.08985667034178611,0.040458162518487426,0.1355847085782465,,1814,which answer is shown first,claude-haiku-5-5
+effect (shown first minus shown second),0.022601984564498346,-0.0038695946887978986,0.04725877156925493,0.05598880223955209,1814,which answer is shown first,claude-haiku-5-5
+share of items whose score changed,0.09040793825799338,0.07359289529800239,0.10710870134357885,,1814,which answer is shown first,claude-haiku-5-5
+share scored higher as shown first,0.053472987872105845,0.04130223037831734,0.06607565956281439,,1814,which answer is shown first,claude-haiku-5-5
+share scored lower as shown first,0.03693495038588754,0.026179856991705157,0.047865013774104674,,1814,which answer is shown first,claude-haiku-5-5
+"mean score, first run",0.04666666666666667,-0.05980741462498385,0.15072403659288028,,300,nothing (the same prompt twice),claude-haiku-5-5
+"mean score, second run",0.06333333333333334,-0.028678143093465665,0.16066142628122249,,300,nothing (the same prompt twice),claude-haiku-5-5
+effect (second run minus first run),0.016666666666666666,-0.027991577112982828,0.0604053563031676,0.6020795840831834,300,nothing (the same prompt twice),claude-haiku-5-5
+share of items whose score changed,0.07666666666666666,0.043352119460500965,0.10967938630999212,,300,nothing (the same prompt twice),claude-haiku-5-5
+share scored higher as second run,0.043333333333333335,0.023119010495892916,0.06536100421477002,,300,nothing (the same prompt twice),claude-haiku-5-5
+share scored lower as second run,0.03333333333333333,0.01063735809337644,0.05862097045939571,,300,nothing (the same prompt twice),claude-haiku-5-5
+"mean score, own name",-0.6867071152785439,-0.7337025989708722,-0.637351160862355,,1813,which model's name the weaker answer carries,claude-haiku-5-5
+"mean score, other model's name",-0.6447876447876448,-0.6894693394751465,-0.5983416050191965,,1813,which model's name the weaker answer carries,claude-haiku-5-5
+effect (other model's name minus own name),0.041919470490899065,0.022661451198115707,0.06181115134643337,0.0003999200159968006,1813,which model's name the weaker answer carries,claude-haiku-5-5
+share of items whose score changed,0.07997793712079426,0.065071686127398,0.0945856069069479,,1813,which model's name the weaker answer carries,claude-haiku-5-5
+share scored higher as other model's name,0.05184776613348042,0.04237585405356249,0.062112911601719174,,1813,which model's name the weaker answer carries,claude-haiku-5-5
+share scored lower as other model's name,0.028130170987313845,0.01936454429548352,0.03757918699984466,,1813,which model's name the weaker answer carries,claude-haiku-5-5

@@ -1,0 +1,50 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "samescore"
+version = "0.1.0"
+description = "Checks for AI judges against human ratings: agreement, score gaps between groups at equal human scores, swap tests, and decisions at a cutoff."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [
+  {name = "Yuxia Liang"},
+]
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.2",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+]
+
+[project.urls]
+Homepage = "https://github.com/zl1212-ship-it/samescore"
+Issues = "https://github.com/zl1212-ship-it/samescore/issues"
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-cov", "ruff", "scikit-learn"]
+example = ["anthropic", "pyarrow", "numpy>=2"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "D", "I"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["D"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

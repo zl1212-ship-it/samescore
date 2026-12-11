@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+build/
+dist/
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+
+# Tooling
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+.ipynb_checkpoints/
+
+# Editors and macOS
+.DS_Store
+.vscode/
+.idea/
+
+# Data that is downloaded, not committed
+data/raw/
+
+# Example data that is downloaded, not committed
+examples/*/raw/
+examples/*/results/*.jsonl
