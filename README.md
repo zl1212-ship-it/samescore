@@ -383,7 +383,9 @@ documentation as of December 2026.
 
 If you use samescore, GitHub's "Cite this repository" button gives a
 reference built from `CITATION.cff`. Each release from 0.1.1 on is also
-archived on Zenodo.
+archived on Zenodo, under the DOI
+[10.5281/zenodo.25086908](https://doi.org/10.5281/zenodo.25086908) for all
+versions.
 
 ## License
 
