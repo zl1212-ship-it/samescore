@@ -379,6 +379,13 @@ and at a cutoff while allowing for rating error in the human scores, and a
 general swap test. The descriptions above follow each project's own
 documentation as of December 2026.
 
+## How it was made
+
+I decided what samescore checks and how it reports results, and I am
+responsible for it. The code, tests and documentation were written by an AI
+coding assistant, under my direction. The tests and the worked example are
+public, so anyone can check the results.
+
 ## Citing
 
 If you use samescore, GitHub's "Cite this repository" button gives a

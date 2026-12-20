@@ -7,7 +7,7 @@ authors:
   - given-names: Yuxia
     family-names: Liang
     orcid: "https://orcid.org/0009-0008-6489-3836"
-version: 0.1.1
+version: 0.1.2
 license: MIT
 repository-code: "https://github.com/zl1212-ship-it/samescore"
 doi: 10.5281/zenodo.25086908
@@ -15,7 +15,7 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.25086908
     description: "Concept DOI (all versions)"
-date-released: "2026-12-11"
+date-released: "2026-12-19"
 keywords:
   - LLM judges
   - automated scoring
