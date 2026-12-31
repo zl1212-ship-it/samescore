@@ -1,28 +1,44 @@
 # samescore
 
-Checks for AI judges: models that score essays, compare answers, or rate other
-text in place of a human rater.
+**Same quality, same score?** AI models now grade essays, pick the better of
+two answers and rate text in place of people. samescore checks whether such an
+AI judge treats equal work equally: whether it agrees with people as often as
+two people agree with each other, and whether it scores one group's work lower
+than another's when the work is just as good.
 
-The name refers to the question these checks ask: does a judge give the same
-score to work of the same quality?
+**One finding from public data.** GPT-4, used as a judge of chatbot answers,
+leaned toward GPT-4's own answers: among pairs that people judged the same
+way, its verdicts favored those answers by +0.43. A second person, put in the
+judge's seat, favored the same answers by +0.20. So about half of what looked
+like the judge favoring its own answers also shows up when a second person
+scores the same pairs; the judge's own extra lean is +0.23. The numbers and
+how they were computed are in the
+[worked example](https://github.com/zl1212-ship-it/samescore/blob/main/examples/mtbench/RESULTS.md),
+and the story in plain words is in
+[this blog post](https://zl1212-ship-it.github.io/education-methods/posts/ai-judge-second-person/).
 
-## What it does
+It is for anyone who uses an AI to score work and wants to check it first:
+teachers and test makers trying an AI grader, and researchers comparing
+judges.
 
-samescore has four checks:
+## What it checks
 
-- `agreement`: how closely a judge's scores match human scores, and how that
-  compares with the agreement between two human raters.
-- `equal_score`: the gap in a judge's scores between two groups at equal human
-  scores, and how much of it rating error in the human scores could explain.
-- `swap_test`: whether the score moves when one detail that should not matter
-  is changed. Each item is scored in both versions, or in one version drawn at
-  random.
-- `decisions`: at a pass mark, how often the judge fails what a human passed,
-  or passes what a human failed, in each of two groups.
+Four questions, one function each:
 
-Estimates come with bootstrap intervals. A worked example on public data is in
-[examples/mtbench](https://github.com/zl1212-ship-it/samescore/tree/main/examples/mtbench): two judges checked against the human
-votes of MT-Bench.
+- **Does it agree with people?** `agreement` compares the judge with human
+  scores, and with how often two people agree.
+- **Same work, same score, across groups?** `equal_score` measures the gap
+  between two groups at equal human scores, and how much of that gap noise in
+  the human scores could explain.
+- **Does a detail that should not matter move the score?** `swap_test` scores
+  the same item in two versions that differ in one thing only, such as a name
+  or the order of two answers.
+- **Who passes and who fails?** `decisions` looks at a pass mark: how often the
+  judge fails work a person passed, or passes work a person failed, in each of
+  two groups.
+
+Every estimate comes with an interval. The sections below run each check on
+simulated data, show the output and explain how to read it.
 
 ## Install
 
